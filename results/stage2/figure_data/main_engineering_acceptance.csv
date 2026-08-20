@@ -1,0 +1,11 @@
+panel,metric,value,unit
+compensated_voltage,Sag minimum,0.930709800375587,pu
+compensated_voltage,Sag maximum,1.08033237293664,pu
+compensated_voltage,Interruption minimum,0.930575996356147,pu
+compensated_voltage,Interruption maximum,1.07857435521421,pu
+harmonic_distortion,Sag voltage,3.77175720376044,%
+harmonic_distortion,Interruption voltage,3.91571867403167,%
+harmonic_distortion,Source current,4.55192621530786,%
+dc_link,Minimum,2030.79099397406,V
+dc_link,Maximum,2118.5034256187,V
+robustness,Cases passing all 23 criteria,12.0,cases

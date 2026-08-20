@@ -1,0 +1,8 @@
+{
+  "schema": "stage2-b2-screen-derived-v1",
+  "sha256": {
+    "per_scenario.csv": "2ea54553bacfcb92a1aea40c1346d88971da2602d818cc65a6a401879f8b641c",
+    "provenance.json": "e4e01df6fe23092f6fff542be21a2215fd6735991cce6069f0358992867d5fbe",
+    "stratum_metrics.json": "d3dc7e1dd8505c694fbaad3770c995e90b79c9fd118a5d8431c0900ec491d1d1"
+  }
+}

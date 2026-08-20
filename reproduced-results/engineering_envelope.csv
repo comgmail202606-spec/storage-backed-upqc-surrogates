@@ -1,0 +1,26 @@
+scope,metric,nominal_value,robustness_min_value,robustness_max_value,robustness_case_count,lower_limit,upper_limit,passed,unit,evidence_class
+acceptance,APF current-distortion reduction,98.7373446151588,,,,50,inf,1,%,engineering_simulation
+acceptance,Battery SOC decrease over study,0.0045889929346856,,,,0.0001,0.1,1,fraction,engineering_simulation
+acceptance,DC-link maximum voltage,2118.5034256187,2118.5034256187,2118.5034256187,12,0,2200,1,V,engineering_simulation
+acceptance,DC-link minimum voltage,2030.79099397406,2019.80670680001,2036.2172622239,12,1800,inf,1,V,engineering_simulation
+acceptance,Interruption continuous settling time,0,,,,0,2,1,ms,engineering_simulation
+acceptance,Interruption detection time,1.11022302462516e-13,,,,0,2,1,ms,engineering_simulation
+acceptance,Interruption post-2-ms in-band compliance,100,,,,100,100,1,%,engineering_simulation
+acceptance,Interruption post-2-ms maximum voltage,1.07857435521421,1.07875762326345,1.08040686598533,12,0,1.1,1,p.u.,engineering_simulation
+acceptance,Interruption post-2-ms minimum voltage,0.930575996356147,0.931075115947697,0.933863355453744,12,0.9,inf,1,p.u.,engineering_simulation
+acceptance,"Interruption voltage THD, worst phase",3.91571867403167,3.93663290921035,4.02231816528454,12,0,5,1,%,engineering_simulation
+acceptance,Sag continuous settling time,0,,,,0,2,1,ms,engineering_simulation
+acceptance,Sag detection time,0.0450000000001421,,,,0,2,1,ms,engineering_simulation
+acceptance,Sag post-2-ms in-band compliance,100,,,,100,100,1,%,engineering_simulation
+acceptance,Sag post-2-ms maximum voltage,1.08033237293664,1.07747362105225,1.08132998389113,12,0,1.1,1,p.u.,engineering_simulation
+acceptance,Sag post-2-ms minimum voltage,0.930709800375587,0.928072421891149,0.930997235572988,12,0.9,inf,1,p.u.,engineering_simulation
+acceptance,"Sag voltage THD, worst phase",3.77175720376044,3.62841967181508,3.84391763592543,12,0,5,1,%,engineering_simulation
+acceptance,Sag/interruption mode overlap,0,,,,0,0,1,%,engineering_simulation
+acceptance,"Source current THD to 2.5 kHz, worst phase",4.55192621530786,4.6118980641874,4.6251111828395,12,0,5,1,%,engineering_simulation
+acceptance,Source current negative-sequence ratio,0.254632919389916,,,,0,2,1,%,engineering_simulation
+acceptance,Source power factor,0.966120829263293,,,,0.95,inf,1,p.u.,engineering_simulation
+acceptance,Source voltage during interruption,2.71254197055975e-33,,,,0,0.02,1,p.u.,engineering_simulation
+acceptance,Source voltage during sag,0.449999999997947,,,,0.4,0.5,1,p.u.,engineering_simulation
+acceptance,Verified regulation functions,5,,,,4,inf,1,count,engineering_simulation
+robustness,accepted_test_observations,276,,,12,276,276,1,observations,engineering_simulation
+robustness,all_23_passed_cases,12,,,12,12,12,1,cases,engineering_simulation

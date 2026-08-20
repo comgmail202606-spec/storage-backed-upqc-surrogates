@@ -1,0 +1,6 @@
+shift,calibration_scenarios,development_scenarios,analysis_unit,evidence_class,B2_status
+ID,50,40,scenario_config,development_exploratory,post_screen
+grid,50,40,scenario_config,development_exploratory,post_screen
+load,50,40,scenario_config,development_exploratory,post_screen
+storage,50,40,scenario_config,development_exploratory,post_screen
+compound,50,40,scenario_config,development_exploratory,post_screen

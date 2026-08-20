@@ -1,0 +1,6 @@
+topic,disposition,member_count,detail,central_performance,evidence_class
+M_screen,STOP,2,non-retained fixed-screen gate,False,development_exploratory
+UQ,DIAGNOSTIC_ONLY,2,two-member interval diagnostic; 5 frozen summaries,False,development_exploratory
+historical_capacitance,PROVENANCE_ONLY,,Historical fixed-condition=0.12 F; Multi-condition screen=1.2 F,False,historical_context
+pilot_sensitivity,SUPPORTING_DIAGNOSTIC,,6 frozen sensitivity axes,False,development_exploratory
+representative_trajectory,ILLUSTRATIVE_ONLY,2,4001 time points are not inferential rows,False,development_exploratory

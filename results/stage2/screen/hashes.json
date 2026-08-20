@@ -1,0 +1,9 @@
+{
+  "schema": "stage2-development-screen-evaluation-v1",
+  "sha256": {
+    "gate_decision.json": "3ad95cbe31e8ba99a5836dd3ab76be0b919ee417354dcb046f9f63d051342bf4",
+    "per_scenario.csv": "11f3b54b2b68f3a61353bd7f0850b1b70189abb4b87c7d7e24a899cf47d9d0fc",
+    "provenance.json": "603ce61d03f5fc5afba6579d1282b7633b7efb6c9a70df8dee1d55c7e5ca1ce1",
+    "stratum_metrics.json": "f2436cc55cc5b14658a51ce1ed4f8b4213b44478e294b9b4f912c535499bb35b"
+  }
+}

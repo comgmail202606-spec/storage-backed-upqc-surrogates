@@ -1,0 +1,10 @@
+check_key,check,passed
+ensemble_integrity,Ensemble integrity,True
+id_noninferiority,ID non-inferiority,True
+ood_improvement_vs_b1,OOD improvement vs B1,False
+ood_improvement_vs_b3,OOD improvement vs B3,False
+ood_strata_vs_b1,OOD strata vs B1,False
+ood_strata_vs_b3,OOD strata vs B3,False
+engineering_noninferiority,Engineering non-inferiority,False
+soc_coverage,SOC coverage,True
+soc_interval_width,SOC interval width,False

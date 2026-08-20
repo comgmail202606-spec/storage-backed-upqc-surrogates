@@ -1,0 +1,13 @@
+split,split_label,n_scenarios,domain
+id_train,Training: ID,400,ID
+id_val,Validation: ID,100,ID
+calib_id,Calibration: ID,50,ID
+calib_grid,Calibration: grid OOD,50,OOD
+calib_load,Calibration: load OOD,50,OOD
+calib_storage,Calibration: storage OOD,50,OOD
+calib_compound,Calibration: compound OOD,50,OOD
+dev_id,Development: ID,40,ID
+dev_grid,Development: grid OOD,40,OOD
+dev_load,Development: load OOD,40,OOD
+dev_storage,Development: storage OOD,40,OOD
+dev_compound,Development: compound OOD,40,OOD

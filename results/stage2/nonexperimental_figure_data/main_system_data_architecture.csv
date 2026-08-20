@@ -1,0 +1,41 @@
+record_type,source,target,label,relation
+node,grid,,"10 kV grid
+source and disturbances",plant
+node,series,,"Series DVR
+PLL + voltage control + 10 kHz PWM",plant
+node,pcc,,Protected PCC,plant
+node,load,,"Critical process load
+and nonlinear/auxiliary loads",plant
+node,shunt,,"Shunt APF
+current-quality control + 10 kHz PWM",plant
+node,pcs,,"Ride-through PCS
+interruption voltage support",plant
+node,bess,,"720 Ah, 2 kV BESS + DC link
+Nominal energy scale: 1.44 MWh (physics scale)
+shared by DVR/APF/PCS",plant
+node,warmup,,"2 s warm-up + 0.2 s record
+5 microsecond solver step",data
+node,sweep,,"Event x context sweep
+6 event + 5 plant-context variables",data
+node,dataset,,"950 trajectories
+configuration/event-disjoint roles",data
+node,b12,,"B1/B2 conditional field
+with/without integral closure",model
+node,b34,,"B3/B4 DeepONet
+without/with static closure",model
+node,eval,,"Two-seed ensemble means
+Scenario-level evaluation",model
+edge,grid,series,,power path
+edge,series,pcc,,series compensation
+edge,pcc,load,,protected supply
+edge,shunt,pcc,,shunt compensation
+edge,pcs,load,,interruption ride-through
+edge,bess,series,,shared DC link
+edge,bess,shunt,,shared DC link
+edge,bess,pcs,,shared DC link
+edge,warmup,sweep,,frozen simulation protocol
+edge,sweep,dataset,,offline data generation
+edge,dataset,b12,,offline fitting inputs
+edge,dataset,b34,,offline fitting inputs
+edge,b12,eval,,frozen checkpoint inference
+edge,b34,eval,,frozen checkpoint inference

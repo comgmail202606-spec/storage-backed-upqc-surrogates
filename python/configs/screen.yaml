@@ -1,0 +1,33 @@
+schema: stage2-screen-config-v1
+phase: screen
+study: unified-fixed-condition-engineering-closure-and-multicontext-ood-uq
+data_dir: ../../data/development
+output_dir: ../../runs/screen
+include_b2: false
+model_arm: M
+objective: group_dro
+loss:
+  data: 1.0
+  initial: 0.10
+  energy: 0.00001
+  closure: 0.0001
+  band: 0.001
+  source: 0.001
+train:
+  steps: 1500
+  batch_size: 1024
+  grad_accum_steps: 2
+  event_fraction: 0.65
+  lr: 0.001
+  weight_decay: 0.00001
+  val_every: 100
+  patience: 15
+  amp: true
+  device: auto
+  physics_scenarios: 8
+  physics_grid: 33
+  group_eta: 0.05
+  group_weight_cap: 5.0
+  cvar_fraction: 0.5
+  grad_clip: 1.0
+  energy_warmup_fraction: 0.30

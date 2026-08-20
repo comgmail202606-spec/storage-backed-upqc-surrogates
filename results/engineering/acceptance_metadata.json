@@ -1,0 +1,13 @@
+{
+  "warmup_s": 2,
+  "record_duration_s": 0.2,
+  "model_sha256": "331d022b30cd91b3264851b1fd47d5d2e61a021d3d7fe5257eeb9dc218d59b31",
+  "generated_utc": "2026-08-11T12:36:40.929Z",
+  "passed_count": 23,
+  "criteria_count": 23,
+  "overall_passed": true,
+  "pcs_amplitude_factor": 1.16,
+  "dvr_feedback_factor": 5,
+  "dvr_injection_factor": 1.1,
+  "source_current_broadband_distortion_percent": 4.658157189374684
+}

@@ -1,0 +1,5 @@
+role,n_scenarios,evidence_class
+training,400,development_support
+validation,100,development_support
+calibration,250,development_support
+development,200,development_exploratory

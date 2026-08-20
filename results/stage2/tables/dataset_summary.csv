@@ -1,0 +1,13 @@
+split,design_count,success_count,failure_count,engineering_noncompliance_count
+id_train,400,400,0,0
+id_val,100,100,0,0
+calib_id,50,50,0,0
+calib_grid,50,50,0,0
+calib_load,50,50,0,0
+calib_storage,50,50,0,0
+calib_compound,50,50,0,0
+dev_id,40,40,0,0
+dev_grid,40,40,0,0
+dev_load,40,40,0,0
+dev_storage,40,40,0,0
+dev_compound,40,40,0,0

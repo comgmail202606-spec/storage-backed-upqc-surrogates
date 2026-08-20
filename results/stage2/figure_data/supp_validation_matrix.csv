@@ -1,0 +1,277 @@
+case_id,Test,Value,LowerLimit,UpperLimit,Passed,criterion_id
+1,Sag detection time,0.0450000000001283,0.0,2.0,1,1
+1,Interruption detection time,1.11022302462516e-13,0.0,2.0,1,2
+1,Sag continuous settling time,0.0,0.0,2.0,1,3
+1,Interruption continuous settling time,0.0,0.0,2.0,1,4
+1,Sag post-2-ms minimum voltage,0.928072421891149,0.9,inf,1,5
+1,Sag post-2-ms maximum voltage,1.07747362105225,0.0,1.1,1,6
+1,Interruption post-2-ms minimum voltage,0.931980764525759,0.9,inf,1,7
+1,Interruption post-2-ms maximum voltage,1.07934697382366,0.0,1.1,1,8
+1,Sag post-2-ms in-band compliance,100.0,100.0,100.0,1,9
+1,Interruption post-2-ms in-band compliance,100.0,100.0,100.0,1,10
+1,"Sag voltage THD, worst phase",3.62841967181508,0.0,5.0,1,11
+1,"Interruption voltage THD, worst phase",3.98637306022814,0.0,5.0,1,12
+1,"Source current THD to 2.5 kHz, worst phase",4.6251111828395,0.0,5.0,1,13
+1,APF current-distortion reduction,98.7170950011746,50.0,inf,1,14
+1,Source power factor,0.965884080531197,0.95,inf,1,15
+1,Source current negative-sequence ratio,0.267010792081825,0.0,2.0,1,16
+1,DC-link minimum voltage,2026.46702026518,1800.0,inf,1,17
+1,DC-link maximum voltage,2118.5034256187,0.0,2200.0,1,18
+1,Source voltage during sag,0.419999999998107,0.4,0.5,1,19
+1,Source voltage during interruption,1.953163115386e-22,0.0,0.02,1,20
+1,Sag/interruption mode overlap,0.0,0.0,0.0,1,21
+1,Verified regulation functions,5.0,4.0,inf,1,22
+1,Battery SOC decrease over study,0.0052026258843511,0.0001,0.1,1,23
+2,Sag detection time,0.0400000000002065,0.0,2.0,1,1
+2,Interruption detection time,0.0,0.0,2.0,1,2
+2,Sag continuous settling time,0.0,0.0,2.0,1,3
+2,Interruption continuous settling time,0.0,0.0,2.0,1,4
+2,Sag post-2-ms minimum voltage,0.929523899573102,0.9,inf,1,5
+2,Sag post-2-ms maximum voltage,1.07896705289945,0.0,1.1,1,6
+2,Interruption post-2-ms minimum voltage,0.93225698144109,0.9,inf,1,7
+2,Interruption post-2-ms maximum voltage,1.08018975704215,0.0,1.1,1,8
+2,Sag post-2-ms in-band compliance,100.0,100.0,100.0,1,9
+2,Interruption post-2-ms in-band compliance,100.0,100.0,100.0,1,10
+2,"Sag voltage THD, worst phase",3.71010202989861,0.0,5.0,1,11
+2,"Interruption voltage THD, worst phase",3.97848414277987,0.0,5.0,1,12
+2,"Source current THD to 2.5 kHz, worst phase",4.62140133809985,0.0,5.0,1,13
+2,APF current-distortion reduction,98.7181180644856,50.0,inf,1,14
+2,Source power factor,0.965982160370816,0.95,inf,1,15
+2,Source current negative-sequence ratio,0.202723618110996,0.0,2.0,1,16
+2,DC-link minimum voltage,2021.45224252967,1800.0,inf,1,17
+2,DC-link maximum voltage,2118.5034256187,0.0,2200.0,1,18
+2,Source voltage during sag,0.419999999998099,0.4,0.5,1,19
+2,Source voltage during interruption,7.099048257297779e-28,0.0,0.02,1,20
+2,Sag/interruption mode overlap,0.0,0.0,0.0,1,21
+2,Verified regulation functions,5.0,4.0,inf,1,22
+2,Battery SOC decrease over study,0.0048886292912442,0.0001,0.1,1,23
+3,Sag detection time,0.0450000000003642,0.0,2.0,1,1
+3,Interruption detection time,3.33066907387547e-13,0.0,2.0,1,2
+3,Sag continuous settling time,0.0,0.0,2.0,1,3
+3,Interruption continuous settling time,0.0,0.0,2.0,1,4
+3,Sag post-2-ms minimum voltage,0.928181380081814,0.9,inf,1,5
+3,Sag post-2-ms maximum voltage,1.08055893176142,0.0,1.1,1,6
+3,Interruption post-2-ms minimum voltage,0.931075115947697,0.9,inf,1,7
+3,Interruption post-2-ms maximum voltage,1.07910441995116,0.0,1.1,1,8
+3,Sag post-2-ms in-band compliance,100.0,100.0,100.0,1,9
+3,Interruption post-2-ms in-band compliance,100.0,100.0,100.0,1,10
+3,"Sag voltage THD, worst phase",3.79861975206412,0.0,5.0,1,11
+3,"Interruption voltage THD, worst phase",3.94088850194328,0.0,5.0,1,12
+3,"Source current THD to 2.5 kHz, worst phase",4.6118980641874,0.0,5.0,1,13
+3,APF current-distortion reduction,98.7208391882986,50.0,inf,1,14
+3,Source power factor,0.966019008474219,0.95,inf,1,15
+3,Source current negative-sequence ratio,0.190892740805669,0.0,2.0,1,16
+3,DC-link minimum voltage,2026.78174355963,1800.0,inf,1,17
+3,DC-link maximum voltage,2118.5034256187,0.0,2200.0,1,18
+3,Source voltage during sag,0.419999999998089,0.4,0.5,1,19
+3,Source voltage during interruption,2.7125419705597e-33,0.0,0.02,1,20
+3,Sag/interruption mode overlap,0.0,0.0,0.0,1,21
+3,Verified regulation functions,5.0,4.0,inf,1,22
+3,Battery SOC decrease over study,0.0050622247337912,0.0001,0.1,1,23
+4,Sag detection time,0.0450000000002532,0.0,2.0,1,1
+4,Interruption detection time,2.22044604925031e-13,0.0,2.0,1,2
+4,Sag continuous settling time,0.0,0.0,2.0,1,3
+4,Interruption continuous settling time,0.0,0.0,2.0,1,4
+4,Sag post-2-ms minimum voltage,0.928073959160239,0.9,inf,1,5
+4,Sag post-2-ms maximum voltage,1.0788688656182,0.0,1.1,1,6
+4,Interruption post-2-ms minimum voltage,0.931589448114214,0.9,inf,1,7
+4,Interruption post-2-ms maximum voltage,1.07942820765579,0.0,1.1,1,8
+4,Sag post-2-ms in-band compliance,100.0,100.0,100.0,1,9
+4,Interruption post-2-ms in-band compliance,100.0,100.0,100.0,1,10
+4,"Sag voltage THD, worst phase",3.77129864277124,0.0,5.0,1,11
+4,"Interruption voltage THD, worst phase",3.99139106022602,0.0,5.0,1,12
+4,"Source current THD to 2.5 kHz, worst phase",4.62147563345011,0.0,5.0,1,13
+4,APF current-distortion reduction,98.7180606553409,50.0,inf,1,14
+4,Source power factor,0.966101186306139,0.95,inf,1,15
+4,Source current negative-sequence ratio,0.243269365807312,0.0,2.0,1,16
+4,DC-link minimum voltage,2019.80670680001,1800.0,inf,1,17
+4,DC-link maximum voltage,2118.5034256187,0.0,2200.0,1,18
+4,Source voltage during sag,0.419999999998089,0.4,0.5,1,19
+4,Source voltage during interruption,7.27876151953984e-28,0.0,0.02,1,20
+4,Sag/interruption mode overlap,0.0,0.0,0.0,1,21
+4,Verified regulation functions,5.0,4.0,inf,1,22
+4,Battery SOC decrease over study,0.0047486221403119,0.0001,0.1,1,23
+5,Sag detection time,0.0450000000001283,0.0,2.0,1,1
+5,Interruption detection time,1.11022302462516e-13,0.0,2.0,1,2
+5,Sag continuous settling time,0.0,0.0,2.0,1,3
+5,Interruption continuous settling time,0.0,0.0,2.0,1,4
+5,Sag post-2-ms minimum voltage,0.930997235572988,0.9,inf,1,5
+5,Sag post-2-ms maximum voltage,1.08029351869852,0.0,1.1,1,6
+5,Interruption post-2-ms minimum voltage,0.933595258567832,0.9,inf,1,7
+5,Interruption post-2-ms maximum voltage,1.07923691140373,0.0,1.1,1,8
+5,Sag post-2-ms in-band compliance,100.0,100.0,100.0,1,9
+5,Interruption post-2-ms in-band compliance,100.0,100.0,100.0,1,10
+5,"Sag voltage THD, worst phase",3.7426144990561,0.0,5.0,1,11
+5,"Interruption voltage THD, worst phase",4.02231816528454,0.0,5.0,1,12
+5,"Source current THD to 2.5 kHz, worst phase",4.6251111828395,0.0,5.0,1,13
+5,APF current-distortion reduction,98.7170950011746,50.0,inf,1,14
+5,Source power factor,0.965884080531197,0.95,inf,1,15
+5,Source current negative-sequence ratio,0.267010792081825,0.0,2.0,1,16
+5,DC-link minimum voltage,2030.68267723162,1800.0,inf,1,17
+5,DC-link maximum voltage,2118.5034256187,0.0,2200.0,1,18
+5,Source voltage during sag,0.449999999997972,0.4,0.5,1,19
+5,Source voltage during interruption,1.953163115386e-22,0.0,0.02,1,20
+5,Sag/interruption mode overlap,0.0,0.0,0.0,1,21
+5,Verified regulation functions,5.0,4.0,inf,1,22
+5,Battery SOC decrease over study,0.0043858064690596,0.0001,0.1,1,23
+6,Sag detection time,0.0450000000000172,0.0,2.0,1,1
+6,Interruption detection time,0.0,0.0,2.0,1,2
+6,Sag continuous settling time,0.0,0.0,2.0,1,3
+6,Interruption continuous settling time,0.0,0.0,2.0,1,4
+6,Sag post-2-ms minimum voltage,0.928205796159186,0.9,inf,1,5
+6,Sag post-2-ms maximum voltage,1.07906050440648,0.0,1.1,1,6
+6,Interruption post-2-ms minimum voltage,0.932634929018066,0.9,inf,1,7
+6,Interruption post-2-ms maximum voltage,1.08040686598533,0.0,1.1,1,8
+6,Sag post-2-ms in-band compliance,100.0,100.0,100.0,1,9
+6,Interruption post-2-ms in-band compliance,100.0,100.0,100.0,1,10
+6,"Sag voltage THD, worst phase",3.74594432495611,0.0,5.0,1,11
+6,"Interruption voltage THD, worst phase",3.97895703430212,0.0,5.0,1,12
+6,"Source current THD to 2.5 kHz, worst phase",4.62140133809985,0.0,5.0,1,13
+6,APF current-distortion reduction,98.7181180644856,50.0,inf,1,14
+6,Source power factor,0.965982160370816,0.95,inf,1,15
+6,Source current negative-sequence ratio,0.202723618110996,0.0,2.0,1,16
+6,DC-link minimum voltage,2023.71315571987,1800.0,inf,1,17
+6,DC-link maximum voltage,2118.5034256187,0.0,2200.0,1,18
+6,Source voltage during sag,0.449999999997965,0.4,0.5,1,19
+6,Source voltage during interruption,7.099048257297779e-28,0.0,0.02,1,20
+6,Sag/interruption mode overlap,0.0,0.0,0.0,1,21
+6,Verified regulation functions,5.0,4.0,inf,1,22
+6,Battery SOC decrease over study,0.0047991501001689,0.0001,0.1,1,23
+7,Sag detection time,0.0450000000003642,0.0,2.0,1,1
+7,Interruption detection time,3.33066907387547e-13,0.0,2.0,1,2
+7,Sag continuous settling time,0.0,0.0,2.0,1,3
+7,Interruption continuous settling time,0.0,0.0,2.0,1,4
+7,Sag post-2-ms minimum voltage,0.930125108000051,0.9,inf,1,5
+7,Sag post-2-ms maximum voltage,1.08132998389113,0.0,1.1,1,6
+7,Interruption post-2-ms minimum voltage,0.931902063697558,0.9,inf,1,7
+7,Interruption post-2-ms maximum voltage,1.07958619451608,0.0,1.1,1,8
+7,Sag post-2-ms in-band compliance,100.0,100.0,100.0,1,9
+7,Interruption post-2-ms in-band compliance,100.0,100.0,100.0,1,10
+7,"Sag voltage THD, worst phase",3.84391763592543,0.0,5.0,1,11
+7,"Interruption voltage THD, worst phase",3.93663290921035,0.0,5.0,1,12
+7,"Source current THD to 2.5 kHz, worst phase",4.6118980641874,0.0,5.0,1,13
+7,APF current-distortion reduction,98.7208391882986,50.0,inf,1,14
+7,Source power factor,0.966019008474219,0.95,inf,1,15
+7,Source current negative-sequence ratio,0.190892740805669,0.0,2.0,1,16
+7,DC-link minimum voltage,2031.98492970203,1800.0,inf,1,17
+7,DC-link maximum voltage,2118.5034256187,0.0,2200.0,1,18
+7,Source voltage during sag,0.449999999997955,0.4,0.5,1,19
+7,Source voltage during interruption,2.7125419705597e-33,0.0,0.02,1,20
+7,Sag/interruption mode overlap,0.0,0.0,0.0,1,21
+7,Verified regulation functions,5.0,4.0,inf,1,22
+7,Battery SOC decrease over study,0.0047977241567736,0.0001,0.1,1,23
+8,Sag detection time,0.0450000000002532,0.0,2.0,1,1
+8,Interruption detection time,2.22044604925031e-13,0.0,2.0,1,2
+8,Sag continuous settling time,0.0,0.0,2.0,1,3
+8,Interruption continuous settling time,0.0,0.0,2.0,1,4
+8,Sag post-2-ms minimum voltage,0.929291719561206,0.9,inf,1,5
+8,Sag post-2-ms maximum voltage,1.07925928649109,0.0,1.1,1,6
+8,Interruption post-2-ms minimum voltage,0.932059548482156,0.9,inf,1,7
+8,Interruption post-2-ms maximum voltage,1.07923827155317,0.0,1.1,1,8
+8,Sag post-2-ms in-band compliance,100.0,100.0,100.0,1,9
+8,Interruption post-2-ms in-band compliance,100.0,100.0,100.0,1,10
+8,"Sag voltage THD, worst phase",3.78414032824079,0.0,5.0,1,11
+8,"Interruption voltage THD, worst phase",3.97419331100182,0.0,5.0,1,12
+8,"Source current THD to 2.5 kHz, worst phase",4.62147563345011,0.0,5.0,1,13
+8,APF current-distortion reduction,98.7180606553409,50.0,inf,1,14
+8,Source power factor,0.966101186306139,0.95,inf,1,15
+8,Source current negative-sequence ratio,0.243269365807312,0.0,2.0,1,16
+8,DC-link minimum voltage,2024.11616525345,1800.0,inf,1,17
+8,DC-link maximum voltage,2118.5034256187,0.0,2200.0,1,18
+8,Source voltage during sag,0.449999999997955,0.4,0.5,1,19
+8,Source voltage during interruption,7.27876151953984e-28,0.0,0.02,1,20
+8,Sag/interruption mode overlap,0.0,0.0,0.0,1,21
+8,Verified regulation functions,5.0,4.0,inf,1,22
+8,Battery SOC decrease over study,0.0046018328208958,0.0001,0.1,1,23
+9,Sag detection time,0.0450000000001283,0.0,2.0,1,1
+9,Interruption detection time,1.11022302462516e-13,0.0,2.0,1,2
+9,Sag continuous settling time,0.0,0.0,2.0,1,3
+9,Interruption continuous settling time,0.0,0.0,2.0,1,4
+9,Sag post-2-ms minimum voltage,0.928992494232067,0.9,inf,1,5
+9,Sag post-2-ms maximum voltage,1.07979608613957,0.0,1.1,1,6
+9,Interruption post-2-ms minimum voltage,0.933863355453744,0.9,inf,1,7
+9,Interruption post-2-ms maximum voltage,1.07971801407651,0.0,1.1,1,8
+9,Sag post-2-ms in-band compliance,100.0,100.0,100.0,1,9
+9,Interruption post-2-ms in-band compliance,100.0,100.0,100.0,1,10
+9,"Sag voltage THD, worst phase",3.80117614235467,0.0,5.0,1,11
+9,"Interruption voltage THD, worst phase",3.99966314189532,0.0,5.0,1,12
+9,"Source current THD to 2.5 kHz, worst phase",4.6251111828395,0.0,5.0,1,13
+9,APF current-distortion reduction,98.7170950011746,50.0,inf,1,14
+9,Source power factor,0.965884080531197,0.95,inf,1,15
+9,Source current negative-sequence ratio,0.267010792081825,0.0,2.0,1,16
+9,DC-link minimum voltage,2034.5414979381,1800.0,inf,1,17
+9,DC-link maximum voltage,2118.5034256187,0.0,2200.0,1,18
+9,Source voltage during sag,0.479999999997838,0.4,0.5,1,19
+9,Source voltage during interruption,1.953163115386e-22,0.0,0.02,1,20
+9,Sag/interruption mode overlap,0.0,0.0,0.0,1,21
+9,Verified regulation functions,5.0,4.0,inf,1,22
+9,Battery SOC decrease over study,0.0042564645850689,0.0001,0.1,1,23
+10,Sag detection time,0.0450000000000172,0.0,2.0,1,1
+10,Interruption detection time,0.0,0.0,2.0,1,2
+10,Sag continuous settling time,0.0,0.0,2.0,1,3
+10,Interruption continuous settling time,0.0,0.0,2.0,1,4
+10,Sag post-2-ms minimum voltage,0.929046754063752,0.9,inf,1,5
+10,Sag post-2-ms maximum voltage,1.07996473638976,0.0,1.1,1,6
+10,Interruption post-2-ms minimum voltage,0.932888471505241,0.9,inf,1,7
+10,Interruption post-2-ms maximum voltage,1.07875762326345,0.0,1.1,1,8
+10,Sag post-2-ms in-band compliance,100.0,100.0,100.0,1,9
+10,Interruption post-2-ms in-band compliance,100.0,100.0,100.0,1,10
+10,"Sag voltage THD, worst phase",3.76440076551697,0.0,5.0,1,11
+10,"Interruption voltage THD, worst phase",3.98505214420478,0.0,5.0,1,12
+10,"Source current THD to 2.5 kHz, worst phase",4.62140133809985,0.0,5.0,1,13
+10,APF current-distortion reduction,98.7181180644856,50.0,inf,1,14
+10,Source power factor,0.965982160370816,0.95,inf,1,15
+10,Source current negative-sequence ratio,0.202723618110996,0.0,2.0,1,16
+10,DC-link minimum voltage,2026.69539968924,1800.0,inf,1,17
+10,DC-link maximum voltage,2118.5034256187,0.0,2200.0,1,18
+10,Source voltage during sag,0.479999999997828,0.4,0.5,1,19
+10,Source voltage during interruption,7.099048257297779e-28,0.0,0.02,1,20
+10,Sag/interruption mode overlap,0.0,0.0,0.0,1,21
+10,Verified regulation functions,5.0,4.0,inf,1,22
+10,Battery SOC decrease over study,0.0047017650561969,0.0001,0.1,1,23
+11,Sag detection time,0.0450000000003642,0.0,2.0,1,1
+11,Interruption detection time,3.33066907387547e-13,0.0,2.0,1,2
+11,Sag continuous settling time,0.0,0.0,2.0,1,3
+11,Interruption continuous settling time,0.0,0.0,2.0,1,4
+11,Sag post-2-ms minimum voltage,0.929019322792843,0.9,inf,1,5
+11,Sag post-2-ms maximum voltage,1.08055130840913,0.0,1.1,1,6
+11,Interruption post-2-ms minimum voltage,0.931385156046523,0.9,inf,1,7
+11,Interruption post-2-ms maximum voltage,1.0800530032789,0.0,1.1,1,8
+11,Sag post-2-ms in-band compliance,100.0,100.0,100.0,1,9
+11,Interruption post-2-ms in-band compliance,100.0,100.0,100.0,1,10
+11,"Sag voltage THD, worst phase",3.82742357703822,0.0,5.0,1,11
+11,"Interruption voltage THD, worst phase",3.96347258593364,0.0,5.0,1,12
+11,"Source current THD to 2.5 kHz, worst phase",4.6118980641874,0.0,5.0,1,13
+11,APF current-distortion reduction,98.7208391882986,50.0,inf,1,14
+11,Source power factor,0.966019008474219,0.95,inf,1,15
+11,Source current negative-sequence ratio,0.190892740805669,0.0,2.0,1,16
+11,DC-link minimum voltage,2036.2172622239,1800.0,inf,1,17
+11,DC-link maximum voltage,2118.5034256187,0.0,2200.0,1,18
+11,Source voltage during sag,0.479999999997817,0.4,0.5,1,19
+11,Source voltage during interruption,2.7125419705597e-33,0.0,0.02,1,20
+11,Sag/interruption mode overlap,0.0,0.0,0.0,1,21
+11,Verified regulation functions,5.0,4.0,inf,1,22
+11,Battery SOC decrease over study,0.0046389279624463,0.0001,0.1,1,23
+12,Sag detection time,0.0450000000002532,0.0,2.0,1,1
+12,Interruption detection time,2.22044604925031e-13,0.0,2.0,1,2
+12,Sag continuous settling time,0.0,0.0,2.0,1,3
+12,Interruption continuous settling time,0.0,0.0,2.0,1,4
+12,Sag post-2-ms minimum voltage,0.92913345285072,0.9,inf,1,5
+12,Sag post-2-ms maximum voltage,1.07968639717898,0.0,1.1,1,6
+12,Interruption post-2-ms minimum voltage,0.932252371656132,0.9,inf,1,7
+12,Interruption post-2-ms maximum voltage,1.07936229582225,0.0,1.1,1,8
+12,Sag post-2-ms in-band compliance,100.0,100.0,100.0,1,9
+12,Interruption post-2-ms in-band compliance,100.0,100.0,100.0,1,10
+12,"Sag voltage THD, worst phase",3.80926504264805,0.0,5.0,1,11
+12,"Interruption voltage THD, worst phase",3.9891914057472,0.0,5.0,1,12
+12,"Source current THD to 2.5 kHz, worst phase",4.62147563345011,0.0,5.0,1,13
+12,APF current-distortion reduction,98.7180606553409,50.0,inf,1,14
+12,Source power factor,0.966101186306139,0.95,inf,1,15
+12,Source current negative-sequence ratio,0.243269365807312,0.0,2.0,1,16
+12,DC-link minimum voltage,2024.88292101258,1800.0,inf,1,17
+12,DC-link maximum voltage,2118.5034256187,0.0,2200.0,1,18
+12,Source voltage during sag,0.479999999997817,0.4,0.5,1,19
+12,Source voltage during interruption,7.27876151953984e-28,0.0,0.02,1,20
+12,Sag/interruption mode overlap,0.0,0.0,0.0,1,21
+12,Verified regulation functions,5.0,4.0,inf,1,22
+12,Battery SOC decrease over study,0.0045602008699177,0.0001,0.1,1,23

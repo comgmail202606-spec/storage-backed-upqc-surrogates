@@ -1,0 +1,29 @@
+cff-version: "1.2.0"
+message: "If you use this software, please cite both the software and the associated dataset."
+type: software
+title: "Soft integral energy closure in trajectory surrogates for a 10-kV storage-backed UPQC: Backbone-dependent error patterns under context shifts"
+version: "1.0.0"
+license: MIT
+authors:
+  - given-names: Dongyang
+    family-names: Li
+    email: netyeahh@yeah.net
+  - given-names: Taiyuan
+    family-names: Yin
+repository-code: "https://github.com/comgmail202606-spec/storage-backed-upqc-surrogates"
+url: "https://github.com/comgmail202606-spec/storage-backed-upqc-surrogates"
+keywords:
+  - UPQC
+  - trajectory surrogate
+  - physics-informed learning
+  - out-of-distribution assessment
+references:
+  - type: dataset
+    title: "Storage-backed UPQC multicontext surrogate dataset and reproducibility archive"
+    authors:
+      - given-names: Dongyang
+        family-names: Li
+      - given-names: Taiyuan
+        family-names: Yin
+    doi: "10.5281/zenodo.22025601"
+    url: "https://doi.org/10.5281/zenodo.22025601"

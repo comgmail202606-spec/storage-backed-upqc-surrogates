@@ -1,0 +1,26 @@
+{
+  "matlab": {
+    "release": "R2022b",
+    "required_products": [
+      "MATLAB",
+      "Simulink",
+      "Simscape Electrical (Specialized Power Systems)"
+    ]
+  },
+  "python": {
+    "cuda_available": true,
+    "cuda_runtime": "12.8",
+    "implementation": "CPython",
+    "packages": {
+      "PyYAML": "6.0.3",
+      "matplotlib": "3.11.1",
+      "numpy": "2.5.2",
+      "pandas": "3.0.5",
+      "pytest": "9.1.1",
+      "scipy": "1.18.0",
+      "torch": "2.11.0+cu128"
+    },
+    "version": "3.12.13"
+  },
+  "schema": "public-environment-v1"
+}

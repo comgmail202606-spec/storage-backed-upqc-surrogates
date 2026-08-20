@@ -1,0 +1,7 @@
+candidate,control,metric,family,n_scenarios,mean_difference,ci95_low,ci95_high,probability_candidate_better
+closure,aux,energy_cost_err_soc_pct,pre_specified_primary,30,2.7522585856508544e-05,-8.185103302814417e-05,0.00013879785699046462,0.3119
+closure,aux,rmse_soc,pre_specified_primary,30,-0.00014429067567110922,-0.00019762529528605488,-8.930927747540391e-05,1.0
+closure,data,energy_cost_err_soc_pct,pre_specified_primary,30,-0.00030489906373879367,-0.0005621494399847017,-5.278468622382741e-05,0.9912
+closure,data,rmse_soc,pre_specified_primary,30,-0.00021876219245081383,-0.00033603845046758347,-9.934131653922933e-05,0.9997
+naive,aux,energy_cost_err_soc_pct,pre_specified_primary,30,0.001251548516793516,0.0005429474132145548,0.0019203973561971567,0.0003
+naive,aux,rmse_soc,pre_specified_primary,30,0.00032614785863957783,6.117519580190843e-05,0.0005867445798130306,0.0081

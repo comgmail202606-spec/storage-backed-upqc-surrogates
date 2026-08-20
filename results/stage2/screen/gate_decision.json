@@ -1,0 +1,93 @@
+{
+  "checks": {
+    "engineering_noninferiority": {
+      "passed": false,
+      "v_dc": {
+        "comparison_arm": "B1_ERM",
+        "passed": false,
+        "relative_degradation": 1.0461959080238135
+      },
+      "v_pu": {
+        "comparison_arm": "B1_ERM",
+        "passed": false,
+        "relative_degradation": 0.1761762546374116
+      }
+    },
+    "ensemble_integrity": {
+      "member_counts": {
+        "B1_ERM": 2,
+        "B3_ERM": 2,
+        "B4_ERM": 2,
+        "M_GDRO": 2
+      },
+      "passed": true
+    },
+    "id_noninferiority": {
+      "passed": true,
+      "relative_degradation": 0.04730585667440164
+    },
+    "ood_improvement_vs_b1": {
+      "passed": false,
+      "relative_improvement": -0.6660682990359345
+    },
+    "ood_improvement_vs_b3": {
+      "passed": false,
+      "relative_improvement": -0.4954928880504789
+    },
+    "ood_strata_vs_b1": {
+      "improved_count": 0,
+      "passed": false,
+      "relative_improvement": {
+        "compound": -0.5197437347778069,
+        "grid": -0.6253102111932216,
+        "load": -0.9040764312509143,
+        "storage": -0.8012259262597133
+      },
+      "worst_degradation": 0.9040764312509143
+    },
+    "ood_strata_vs_b3": {
+      "improved_count": 0,
+      "passed": false,
+      "relative_improvement": {
+        "compound": -0.3939896834040667,
+        "grid": -0.5813231480308838,
+        "load": -0.6844505997143835,
+        "storage": -0.5200191266276967
+      },
+      "worst_degradation": 0.6844505997143835
+    },
+    "soc_coverage": {
+      "n": 160,
+      "passed": true,
+      "rate": 0.925,
+      "wilson_lower": 0.8734917309593303
+    },
+    "soc_interval_width": {
+      "comparison_arm": "B1_ERM",
+      "coverage_valid_baselines": [
+        "B1_ERM",
+        "B3_ERM",
+        "B4_ERM"
+      ],
+      "passed": false,
+      "ratio": 2.0513795952854323
+    }
+  },
+  "decision": "stop",
+  "phase": "screen",
+  "rule": "fixed-screen-gate-no-adaptive-tuning",
+  "schema": "stage2-development-screen-evaluation-v1",
+  "thresholds": {
+    "maximum_id_soc_degradation": 0.05,
+    "maximum_ood_stratum_degradation": 0.1,
+    "maximum_voltage_dc_degradation": 0.05,
+    "maximum_width_ratio_to_best_valid_baseline": 1.2,
+    "minimum_improved_ood_strata": 3,
+    "minimum_ood_improvement": 0.1,
+    "minimum_soc_coverage_wilson_lower": 0.8,
+    "required_ensemble_seeds": [
+      17,
+      41
+    ]
+  }
+}
